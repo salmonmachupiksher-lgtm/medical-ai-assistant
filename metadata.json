@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Medical AI Assistant CDSS",
+  "description": "ผู้ช่วยแพทย์เอไอเชิงคลินิกและระบบสนับสนุนการตัดสินใจทางคลินิก (Clinical Decision Support System - CDSS)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
